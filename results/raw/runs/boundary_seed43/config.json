@@ -1,0 +1,40 @@
+{
+  "config": {
+    "pipeline_version": "2.0.0",
+    "profile": "research",
+    "architecture": "lraspp_mobilenet_v3_large",
+    "epochs": 30,
+    "crop_hw": [
+      512,
+      768
+    ],
+    "eval_max_hw": [
+      640,
+      1280
+    ],
+    "batch_size": 4,
+    "num_workers": 1,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "amp": true,
+    "ema_decay": 0.99,
+    "consistency_weight": 1.0,
+    "ramp_epochs": 5,
+    "warmup_epochs": 3,
+    "confidence_threshold": 0.7,
+    "boundary_threshold": 0.9,
+    "boundary_weight": 2.0,
+    "train_boundary_radius": 2,
+    "eval_boundary_fraction": 0.002,
+    "gradient_clip": 5.0,
+    "max_train": null,
+    "max_val": null,
+    "freeze_bn_stats": true,
+    "init_mode": "imagenet"
+  },
+  "variant": "boundary",
+  "seed": 43,
+  "data": "b8b24a50fc2731e7a1287e5172db3bbf8bd3f6537bd325e6beea722c83112bfd",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128"
+}

@@ -1,0 +1,375 @@
+{
+  "format_version": 1,
+  "layout": "four-parts-v1",
+  "part": "A",
+  "assigned_jobs": [
+    [
+      "augmented",
+      42
+    ],
+    [
+      "boundary",
+      42
+    ],
+    [
+      "baseline",
+      42
+    ],
+    [
+      "uniform",
+      42
+    ],
+    [
+      "confidence",
+      42
+    ]
+  ],
+  "missing_jobs": [],
+  "records": [
+    {
+      "signature": "d2d0345dc89f9be6f12c4316acc74b1817915406bd40cf5ad0db0c3dcce33185",
+      "metadata": {
+        "config": {
+          "pipeline_version": "2.0.0",
+          "profile": "research",
+          "architecture": "lraspp_mobilenet_v3_large",
+          "epochs": 30,
+          "crop_hw": [
+            512,
+            768
+          ],
+          "eval_max_hw": [
+            640,
+            1280
+          ],
+          "batch_size": 4,
+          "num_workers": 1,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "amp": true,
+          "ema_decay": 0.99,
+          "consistency_weight": 1.0,
+          "ramp_epochs": 5,
+          "warmup_epochs": 3,
+          "confidence_threshold": 0.7,
+          "boundary_threshold": 0.9,
+          "boundary_weight": 2.0,
+          "train_boundary_radius": 2,
+          "eval_boundary_fraction": 0.002,
+          "gradient_clip": 5.0,
+          "max_train": null,
+          "max_val": null,
+          "freeze_bn_stats": true,
+          "init_mode": "imagenet"
+        },
+        "variant": "baseline",
+        "seed": 42,
+        "data": "b8b24a50fc2731e7a1287e5172db3bbf8bd3f6537bd325e6beea722c83112bfd",
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128"
+      },
+      "result": {
+        "variant": "baseline",
+        "seed": 42,
+        "profile": "research",
+        "completed": true,
+        "epochs_completed": 30,
+        "best_epoch": 30,
+        "architecture": "lraspp_mobilenet_v3_large",
+        "parameters": 3221198,
+        "miou": 0.5282383522635762,
+        "pixel_accuracy": 0.8975569616109487,
+        "boundary_band_miou": 0.2739488231822952,
+        "classes_evaluated": 19,
+        "fog_miou": 0.5784943108199149,
+        "night_miou": 0.4025102166051488,
+        "rain_miou": 0.5145736750377518,
+        "snow_miou": 0.5406249601893499,
+        "worst_weather_miou": 0.4025102166051488,
+        "weather_macro_miou": 0.5090507906630414,
+        "fog_classes_evaluated": 19,
+        "night_classes_evaluated": 19,
+        "rain_classes_evaluated": 19,
+        "snow_classes_evaluated": 19,
+        "boundary_f1": 0.2496812411430851,
+        "boundary_f1_classes_evaluated": 19
+      }
+    },
+    {
+      "signature": "a6ecad4ad0572073aed4d22242a696955a67e4969f10d08abb31ee138e41cda8",
+      "metadata": {
+        "config": {
+          "pipeline_version": "2.0.0",
+          "profile": "research",
+          "architecture": "lraspp_mobilenet_v3_large",
+          "epochs": 30,
+          "crop_hw": [
+            512,
+            768
+          ],
+          "eval_max_hw": [
+            640,
+            1280
+          ],
+          "batch_size": 4,
+          "num_workers": 1,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "amp": true,
+          "ema_decay": 0.99,
+          "consistency_weight": 1.0,
+          "ramp_epochs": 5,
+          "warmup_epochs": 3,
+          "confidence_threshold": 0.7,
+          "boundary_threshold": 0.9,
+          "boundary_weight": 2.0,
+          "train_boundary_radius": 2,
+          "eval_boundary_fraction": 0.002,
+          "gradient_clip": 5.0,
+          "max_train": null,
+          "max_val": null,
+          "freeze_bn_stats": true,
+          "init_mode": "imagenet"
+        },
+        "variant": "augmented",
+        "seed": 42,
+        "data": "b8b24a50fc2731e7a1287e5172db3bbf8bd3f6537bd325e6beea722c83112bfd",
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128"
+      },
+      "result": {
+        "variant": "augmented",
+        "seed": 42,
+        "profile": "research",
+        "completed": true,
+        "epochs_completed": 30,
+        "best_epoch": 27,
+        "architecture": "lraspp_mobilenet_v3_large",
+        "parameters": 3221198,
+        "miou": 0.5279263142121778,
+        "pixel_accuracy": 0.8963082617239916,
+        "boundary_band_miou": 0.2704675739968656,
+        "classes_evaluated": 19,
+        "fog_miou": 0.5860535605950788,
+        "night_miou": 0.3971622880127407,
+        "rain_miou": 0.5119913364830503,
+        "snow_miou": 0.5378197477552554,
+        "worst_weather_miou": 0.3971622880127407,
+        "weather_macro_miou": 0.5082567332115313,
+        "fog_classes_evaluated": 19,
+        "night_classes_evaluated": 19,
+        "rain_classes_evaluated": 19,
+        "snow_classes_evaluated": 19,
+        "boundary_f1": 0.24535133549145188,
+        "boundary_f1_classes_evaluated": 19
+      }
+    },
+    {
+      "signature": "35e452bf235ead2f25ac1d7031ca39bd2353727bc2cbdef338284da3514e16d0",
+      "metadata": {
+        "config": {
+          "pipeline_version": "2.0.0",
+          "profile": "research",
+          "architecture": "lraspp_mobilenet_v3_large",
+          "epochs": 30,
+          "crop_hw": [
+            512,
+            768
+          ],
+          "eval_max_hw": [
+            640,
+            1280
+          ],
+          "batch_size": 4,
+          "num_workers": 1,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "amp": true,
+          "ema_decay": 0.99,
+          "consistency_weight": 1.0,
+          "ramp_epochs": 5,
+          "warmup_epochs": 3,
+          "confidence_threshold": 0.7,
+          "boundary_threshold": 0.9,
+          "boundary_weight": 2.0,
+          "train_boundary_radius": 2,
+          "eval_boundary_fraction": 0.002,
+          "gradient_clip": 5.0,
+          "max_train": null,
+          "max_val": null,
+          "freeze_bn_stats": true,
+          "init_mode": "imagenet"
+        },
+        "variant": "uniform",
+        "seed": 42,
+        "data": "b8b24a50fc2731e7a1287e5172db3bbf8bd3f6537bd325e6beea722c83112bfd",
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128"
+      },
+      "result": {
+        "variant": "uniform",
+        "seed": 42,
+        "profile": "research",
+        "completed": true,
+        "epochs_completed": 30,
+        "best_epoch": 27,
+        "architecture": "lraspp_mobilenet_v3_large",
+        "parameters": 3221198,
+        "miou": 0.5218018148506501,
+        "pixel_accuracy": 0.8963610268260349,
+        "boundary_band_miou": 0.26942419404974777,
+        "classes_evaluated": 19,
+        "fog_miou": 0.5738539308862831,
+        "night_miou": 0.39062116478141995,
+        "rain_miou": 0.5095454678364872,
+        "snow_miou": 0.5359345934555396,
+        "worst_weather_miou": 0.39062116478141995,
+        "weather_macro_miou": 0.5024887892399325,
+        "fog_classes_evaluated": 19,
+        "night_classes_evaluated": 19,
+        "rain_classes_evaluated": 19,
+        "snow_classes_evaluated": 19,
+        "boundary_f1": 0.24009796815592974,
+        "boundary_f1_classes_evaluated": 19
+      }
+    },
+    {
+      "signature": "878a68142d2344730f73779d6be6522b6f276c13cf290c73b0669a63372ef26d",
+      "metadata": {
+        "config": {
+          "pipeline_version": "2.0.0",
+          "profile": "research",
+          "architecture": "lraspp_mobilenet_v3_large",
+          "epochs": 30,
+          "crop_hw": [
+            512,
+            768
+          ],
+          "eval_max_hw": [
+            640,
+            1280
+          ],
+          "batch_size": 4,
+          "num_workers": 1,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "amp": true,
+          "ema_decay": 0.99,
+          "consistency_weight": 1.0,
+          "ramp_epochs": 5,
+          "warmup_epochs": 3,
+          "confidence_threshold": 0.7,
+          "boundary_threshold": 0.9,
+          "boundary_weight": 2.0,
+          "train_boundary_radius": 2,
+          "eval_boundary_fraction": 0.002,
+          "gradient_clip": 5.0,
+          "max_train": null,
+          "max_val": null,
+          "freeze_bn_stats": true,
+          "init_mode": "imagenet"
+        },
+        "variant": "confidence",
+        "seed": 42,
+        "data": "b8b24a50fc2731e7a1287e5172db3bbf8bd3f6537bd325e6beea722c83112bfd",
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128"
+      },
+      "result": {
+        "variant": "confidence",
+        "seed": 42,
+        "profile": "research",
+        "completed": true,
+        "epochs_completed": 30,
+        "best_epoch": 27,
+        "architecture": "lraspp_mobilenet_v3_large",
+        "parameters": 3221198,
+        "miou": 0.5259909821621785,
+        "pixel_accuracy": 0.8964105214579692,
+        "boundary_band_miou": 0.2709173730598982,
+        "classes_evaluated": 19,
+        "fog_miou": 0.5754918251138273,
+        "night_miou": 0.3960150087819298,
+        "rain_miou": 0.5077618804991608,
+        "snow_miou": 0.5436878337039737,
+        "worst_weather_miou": 0.3960150087819298,
+        "weather_macro_miou": 0.5057391370247228,
+        "fog_classes_evaluated": 19,
+        "night_classes_evaluated": 19,
+        "rain_classes_evaluated": 19,
+        "snow_classes_evaluated": 19,
+        "boundary_f1": 0.24233635933873227,
+        "boundary_f1_classes_evaluated": 19
+      }
+    },
+    {
+      "signature": "ad2f94654115b8e3f19c28c46995f28b27dc86344a6dc23061964ee7f61f8b73",
+      "metadata": {
+        "config": {
+          "pipeline_version": "2.0.0",
+          "profile": "research",
+          "architecture": "lraspp_mobilenet_v3_large",
+          "epochs": 30,
+          "crop_hw": [
+            512,
+            768
+          ],
+          "eval_max_hw": [
+            640,
+            1280
+          ],
+          "batch_size": 4,
+          "num_workers": 1,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0001,
+          "amp": true,
+          "ema_decay": 0.99,
+          "consistency_weight": 1.0,
+          "ramp_epochs": 5,
+          "warmup_epochs": 3,
+          "confidence_threshold": 0.7,
+          "boundary_threshold": 0.9,
+          "boundary_weight": 2.0,
+          "train_boundary_radius": 2,
+          "eval_boundary_fraction": 0.002,
+          "gradient_clip": 5.0,
+          "max_train": null,
+          "max_val": null,
+          "freeze_bn_stats": true,
+          "init_mode": "imagenet"
+        },
+        "variant": "boundary",
+        "seed": 42,
+        "data": "b8b24a50fc2731e7a1287e5172db3bbf8bd3f6537bd325e6beea722c83112bfd",
+        "torch": "2.11.0+cu128",
+        "torchvision": "0.26.0+cu128"
+      },
+      "result": {
+        "variant": "boundary",
+        "seed": 42,
+        "profile": "research",
+        "completed": true,
+        "epochs_completed": 30,
+        "best_epoch": 27,
+        "architecture": "lraspp_mobilenet_v3_large",
+        "parameters": 3221198,
+        "miou": 0.5256225455915606,
+        "pixel_accuracy": 0.8971489293626667,
+        "boundary_band_miou": 0.2707241953457909,
+        "classes_evaluated": 19,
+        "fog_miou": 0.5798965228141773,
+        "night_miou": 0.3941823876912527,
+        "rain_miou": 0.5135665792119501,
+        "snow_miou": 0.5358418323184609,
+        "worst_weather_miou": 0.3941823876912527,
+        "weather_macro_miou": 0.5058718305089602,
+        "fog_classes_evaluated": 19,
+        "night_classes_evaluated": 19,
+        "rain_classes_evaluated": 19,
+        "snow_classes_evaluated": 19,
+        "boundary_f1": 0.24110168375428573,
+        "boundary_f1_classes_evaluated": 19
+      }
+    }
+  ]
+}
